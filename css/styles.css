@@ -1,0 +1,49 @@
+header{
+margin: 0 auto;
+text-align: center;
+background-color: rgb(0, 86, 7);
+color: aliceblue;
+width: 60%;
+padding-top: 10px;
+padding-bottom: 10px;
+border-radius: 5px;
+
+}
+
+#section1 {
+background-color: black;
+    margin: 0 auto;
+    text-align: center;
+    width: 50%;
+    height: 280px;
+    color: azure;
+
+}
+
+#section2 {
+
+    margin: 0 auto;
+    text-align: center;
+    width: 50%;
+    height: 500px;
+    background-color: black;
+    color: aliceblue;
+
+}
+
+p,h2{
+    padding: 20px;
+}
+
+
+footer{
+    padding-top: 30px;
+    margin: 0 auto;
+    text-align: center;
+ 
+}
+span{
+    color: rgb(0, 146, 22);
+}
+
+
